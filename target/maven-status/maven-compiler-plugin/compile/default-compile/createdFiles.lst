@@ -1,0 +1,5 @@
+com\example\clinica\AnimalRepository.class
+com\example\clinica\ClinicaVeterinariaApplication.class
+com\example\clinica\AnimalController.class
+com\example\clinica\Animal.class
+com\example\clinica\AnimalService.class
